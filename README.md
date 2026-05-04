@@ -54,14 +54,14 @@ The extraction prompt is stored in:
 
 ```text
 data/raw/linkedin_extraction_prompt.txt
-MCP Tool Source
 
+**MCP Tool Source**
 This project uses the LinkedIn MCP Server developed by Daniel Stricker.
 
-GitHub Repository:
+**GitHub Repository:**
 https://github.com/stickerdaniel/linkedin-mcp-server
 
-MCP Setup Summary
+**MCP Setup Summary**
 
 The MCP tool was configured using Claude Desktop with local MCP server support.
 
@@ -74,7 +74,8 @@ Enabling Local MCP Servers
 Adding the LinkedIn MCP server configuration
 Logging into LinkedIn through MCP
 Verifying the MCP server connection
-Tools and Technologies
+
+**Tools and Technologies**
 Python
 Pandas
 NumPy
@@ -83,7 +84,8 @@ LinkedIn MCP Server
 Claude Desktop
 FAISS (Vector Database)
 GitHub
-Project Workflow
+
+**Project Workflow**
 LinkedIn URLs
         ↓
 MCP Profile Extraction
@@ -101,7 +103,8 @@ Vector Database (FAISS)
 Similarity Search
         ↓
 Networking Match Recommendations
-Repository Structure
+
+**Repository Structure**
 linkedin-profile-matching-system/
 │
 ├── data/
@@ -119,14 +122,14 @@ linkedin-profile-matching-system/
 ├── README.md
 ├── LICENSE
 └── .gitignore
-Expected Outcome
 
+**Expected Outcome**
 The final system will:
 
-identify similar and relevant profiles
-recommend meaningful networking connections
-enable smart search based on profile meaning (not just keywords)
-support event-based professional matching
+-identify similar and relevant profiles
+-recommend meaningful networking connections
+-enable smart search based on profile meaning (not just keywords)
+-support event-based professional matching
 
 Author
 Naaz Fatima
